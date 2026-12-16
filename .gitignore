@@ -2,9 +2,12 @@
 /*
 !/.gitignore
 !/README.md
+!/SECURITY.md
+!/LICENSE
 !/build.ps1
 !/src/
 !/tests/
+!/docs/
 
 /src/*
 !/src/*.cs
@@ -13,3 +16,6 @@
 
 /tests/*
 !/tests/*.cs
+
+/docs/*
+!/docs/screenshot.png

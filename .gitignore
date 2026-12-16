@@ -1,0 +1,15 @@
+# Keep the working vault, exports, preferences and local builds out of Git.
+/*
+!/.gitignore
+!/README.md
+!/build.ps1
+!/src/
+!/tests/
+
+/src/*
+!/src/*.cs
+!/src/app.manifest
+!/src/KeyVault.ico
+
+/tests/*
+!/tests/*.cs
